@@ -28,4 +28,4 @@ updates:
     versioning-strategy: increase-if-necessary
     ignore:
       - dependency-name: "phpunit/phpunit"
-        update-types: [ "version-update:semver-major" ]
+        versions: [ ">=10.0.0" ]

@@ -223,6 +223,12 @@ parameters:
 			path: src/BaseClient.php
 
 		-
+			message: '#^Method yii\\authclient\\BaseClient\:\:getStateStorage\(\) should return yii\\authclient\\StateStorageInterface but returns object\.$#'
+			identifier: return.type
+			count: 1
+			path: src/BaseClient.php
+
+		-
 			message: '#^Method yii\\authclient\\BaseClient\:\:getUserAttributes\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -349,7 +355,7 @@ parameters:
 			path: src/BaseClient.php
 
 		-
-			message: '#^Parameter \#1 \$type of static method yii\\BaseYii\<yii\\web\\IdentityInterface\>\:\:createObject\(\) expects array\{class\?\: class\-string\<mixed\>, __class\?\: class\-string\<mixed\>, \.\.\.\}\|\(callable\(\)\: mixed\)\|class\-string\<mixed\>, array\|string given\.$#'
+			message: '#^Parameter \#1 \$type of static method yii\\BaseYii\<yii\\web\\IdentityInterface\>\:\:createObject\(\) expects array\{class\?\: class\-string\<object\>, __class\?\: class\-string\<object\>, \.\.\.\}\|\(callable\(\)\: object\)\|class\-string\<object\>, array\|string given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/BaseClient.php
@@ -373,6 +379,12 @@ parameters:
 			path: src/BaseClient.php
 
 		-
+			message: '#^Property yii\\authclient\\BaseClient\:\:\$_stateStorage \(array\|string\|yii\\authclient\\StateStorageInterface\) does not accept object\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/BaseClient.php
+
+		-
 			message: '#^Property yii\\authclient\\BaseClient\:\:\$_stateStorage type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -387,12 +399,6 @@ parameters:
 		-
 			message: '#^Property yii\\authclient\\BaseClient\:\:\$_viewOptions type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
-			count: 1
-			path: src/BaseClient.php
-
-		-
-			message: '#^Unable to resolve the template type T in call to static method yii\\BaseYii\<yii\\web\\IdentityInterface\>\:\:createObject\(\)$#'
-			identifier: argument.templateType
 			count: 1
 			path: src/BaseClient.php
 
@@ -511,8 +517,20 @@ parameters:
 			path: src/BaseOAuth.php
 
 		-
+			message: '#^Method yii\\authclient\\BaseOAuth\:\:createSignatureMethod\(\) should return yii\\authclient\\signature\\BaseMethod but returns object\.$#'
+			identifier: return.type
+			count: 1
+			path: src/BaseOAuth.php
+
+		-
 			message: '#^Method yii\\authclient\\BaseOAuth\:\:createToken\(\) has parameter \$tokenConfig with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
+			count: 1
+			path: src/BaseOAuth.php
+
+		-
+			message: '#^Method yii\\authclient\\BaseOAuth\:\:createToken\(\) should return yii\\authclient\\OAuthToken but returns object\.$#'
+			identifier: return.type
 			count: 1
 			path: src/BaseOAuth.php
 
@@ -571,7 +589,7 @@ parameters:
 			path: src/BaseOAuth.php
 
 		-
-			message: '#^Parameter \#1 \$haystack of function stripos expects string, string\|null given\.$#'
+			message: '#^Parameter \#1 \$haystack of function stripos expects string, string\|false given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/BaseOAuth.php
@@ -604,12 +622,6 @@ parameters:
 			message: '#^Result of && is always false\.$#'
 			identifier: booleanAnd.alwaysFalse
 			count: 1
-			path: src/BaseOAuth.php
-
-		-
-			message: '#^Unable to resolve the template type T in call to static method yii\\BaseYii\<yii\\web\\IdentityInterface\>\:\:createObject\(\)$#'
-			identifier: argument.templateType
-			count: 2
 			path: src/BaseOAuth.php
 
 		-
@@ -715,6 +727,12 @@ parameters:
 			path: src/Collection.php
 
 		-
+			message: '#^Method yii\\authclient\\Collection\:\:createClient\(\) should return yii\\authclient\\ClientInterface but returns object\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Collection.php
+
+		-
 			message: '#^Method yii\\authclient\\Collection\:\:getClient\(\) should return yii\\authclient\\ClientInterface but returns object\.$#'
 			identifier: return.type
 			count: 1
@@ -741,12 +759,6 @@ parameters:
 		-
 			message: '#^Property yii\\authclient\\Collection\:\:\$httpClient type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
-			count: 1
-			path: src/Collection.php
-
-		-
-			message: '#^Unable to resolve the template type T in call to static method yii\\BaseYii\<yii\\web\\IdentityInterface\>\:\:createObject\(\)$#'
-			identifier: argument.templateType
 			count: 1
 			path: src/Collection.php
 
@@ -1274,12 +1286,6 @@ parameters:
 
 		-
 			message: '#^Parameter \#2 \.\.\.\$args of function array_merge expects array, array\|false given\.$#'
-			identifier: argument.type
-			count: 1
-			path: src/OpenId.php
-
-		-
-			message: '#^Parameter \#2 \.\.\.\$args of function array_merge expects array, array\|object given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/OpenId.php
